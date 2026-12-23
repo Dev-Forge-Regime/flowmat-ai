@@ -1,0 +1,5 @@
+{
+ "model": "handmade",
+ "stop_reason": "end_turn",
+ "text": "{\"title\": \"Keyring\", \"summary\": \"\", \"items\": [{\"code\": \"M1\", \"name\": \"아크릴 sheet\", \"type\": \"material\", \"unit\": \"kg\"}, {\"code\": \"M2\", \"name\": \"ring\", \"type\": \"material\", \"unit\": \"kg\"}, {\"code\": \"P1\", \"name\": \"Keyring\", \"type\": \"product\", \"unit\": \"ea\"}], \"steps\": [{\"name\": \"Assembly\", \"inputs\": [{\"item\": \"M1\", \"quantity\": 1}, {\"item\": \"M2\", \"quantity\": 1}], \"outputs\": [{\"item\": \"P1\", \"quantity\": 1}], \"minutes\": 10}], \"target\": {\"item\": \"P1\", \"quantity\": 100}}"
+}
