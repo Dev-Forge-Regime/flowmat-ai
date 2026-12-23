@@ -1,0 +1,5 @@
+{
+ "model": "handmade",
+ "stop_reason": "end_turn",
+ "text": "{\"title\": \"수제 비누\", \"summary\": \"\", \"items\": [{\"code\": \"M1\", \"name\": \"코코넛 오일\", \"type\": \"material\", \"unit\": \"kg\"}, {\"code\": \"M2\", \"name\": \"가성소다\", \"type\": \"material\", \"unit\": \"kg\"}, {\"code\": \"M3\", \"name\": \"포장지\", \"type\": \"material\", \"unit\": \"kg\"}, {\"code\": \"S1\", \"name\": \"비누액\", \"type\": \"semi\", \"unit\": \"kg\"}, {\"code\": \"S2\", \"name\": \"비누 덩어리\", \"type\": \"semi\", \"unit\": \"kg\"}, {\"code\": \"P1\", \"name\": \"포장 비누\", \"type\": \"product\", \"unit\": \"ea\"}], \"steps\": [{\"name\": \"혼합\", \"inputs\": [{\"item\": \"M1\", \"quantity\": 1}, {\"item\": \"M2\", \"quantity\": 1}], \"outputs\": [{\"item\": \"S1\", \"quantity\": 1}], \"minutes\": 10}, {\"name\": \"성형\", \"inputs\": [{\"item\": \"S1\", \"quantity\": 1}], \"outputs\": [{\"item\": \"S2\", \"quantity\": 1}], \"minutes\": 10}, {\"name\": \"절단 포장\", \"inputs\": [{\"item\": \"S2\", \"quantity\": 1}, {\"item\": \"M3\", \"quantity\": 1}], \"outputs\": [{\"item\": \"P1\", \"quantity\": 1}], \"minutes\": 10}], \"target\": {\"item\": \"P1\", \"quantity\": 100}}"
+}
