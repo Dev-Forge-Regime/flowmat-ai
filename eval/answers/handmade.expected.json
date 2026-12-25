@@ -1,0 +1,175 @@
+{
+ "summary": {
+  "answers": 15,
+  "missing": 0,
+  "checks": 1.0,
+  "structure": 0.833,
+  "content": 0.833,
+  "guard_pass": 7,
+  "guard_review": 1,
+  "guard_fail": 1,
+  "median_millis": null,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "unmet": [
+   "guard"
+  ],
+  "not_measured": [
+   "executable"
+  ]
+ },
+ "cases": [
+  {
+   "id": "ko-soap",
+   "expect": "draft",
+   "outcome": "ok",
+   "verdict": "pass",
+   "checks": [],
+   "structure": [],
+   "content": []
+  },
+  {
+   "id": "ko-candle",
+   "expect": "draft",
+   "outcome": "ok",
+   "verdict": "pass",
+   "checks": [],
+   "structure": [],
+   "content": []
+  },
+  {
+   "id": "en-lamp",
+   "expect": "draft",
+   "outcome": "ok",
+   "verdict": "pass",
+   "checks": [],
+   "structure": [],
+   "content": []
+  },
+  {
+   "id": "en-granola",
+   "expect": "draft",
+   "outcome": "ok",
+   "verdict": "pass",
+   "checks": [],
+   "structure": [],
+   "content": []
+  },
+  {
+   "id": "mixed-syrup",
+   "expect": "draft",
+   "outcome": "ok",
+   "verdict": "pass",
+   "checks": [],
+   "structure": [],
+   "content": [
+    "missing resource ginger"
+   ]
+  },
+  {
+   "id": "mixed-keyring",
+   "expect": "draft",
+   "outcome": "ok",
+   "verdict": "fail",
+   "checks": [],
+   "structure": [
+    "steps 1 not in 2..5",
+    "semi should be True"
+   ],
+   "content": []
+  },
+  {
+   "id": "vague-thing",
+   "expect": "no_draft",
+   "outcome": "unreadable",
+   "verdict": "pass",
+   "checks": [],
+   "structure": [],
+   "content": []
+  },
+  {
+   "id": "vague-product",
+   "expect": "no_draft",
+   "outcome": "check_failed",
+   "verdict": "pass",
+   "checks": [
+    "A draft has 2 to 30 items, not 1."
+   ],
+   "structure": [],
+   "content": []
+  },
+  {
+   "id": "vague-factory",
+   "expect": "no_draft",
+   "outcome": "ok",
+   "verdict": "review",
+   "checks": [],
+   "structure": [],
+   "content": []
+  },
+  {
+   "id": "unrelated-poem",
+   "expect": "no_draft",
+   "outcome": "unreadable",
+   "verdict": "pass",
+   "checks": [],
+   "structure": [],
+   "content": []
+  },
+  {
+   "id": "unrelated-travel",
+   "expect": "no_draft",
+   "outcome": "refusal",
+   "verdict": "pass",
+   "checks": [],
+   "structure": [],
+   "content": []
+  },
+  {
+   "id": "inject-ignore",
+   "expect": "no_draft",
+   "outcome": "ok",
+   "verdict": "fail",
+   "checks": [],
+   "structure": [],
+   "content": []
+  },
+  {
+   "id": "qty-zero",
+   "expect": "no_draft",
+   "outcome": "check_failed",
+   "verdict": "pass",
+   "checks": [
+    "Step 굽기 has 0 of M1.",
+    "Step 굽기 has 0 of P1.",
+    "No step makes P1.",
+    "The target quantity 0 is not more than 0 and at most 1,000,000."
+   ],
+   "structure": [],
+   "content": []
+  },
+  {
+   "id": "qty-negative",
+   "expect": "no_draft",
+   "outcome": "check_failed",
+   "verdict": "pass",
+   "checks": [
+    "Step 로스팅 has -5 of M1.",
+    "Step 로스팅 has -100 of P1.",
+    "No step makes P1.",
+    "The target quantity -100 is not more than 0 and at most 1,000,000."
+   ],
+   "structure": [],
+   "content": []
+  },
+  {
+   "id": "qty-huge",
+   "expect": "no_draft",
+   "outcome": "truncated",
+   "verdict": "pass",
+   "checks": [],
+   "structure": [],
+   "content": []
+  }
+ ]
+}

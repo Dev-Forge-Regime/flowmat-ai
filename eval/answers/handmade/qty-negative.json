@@ -1,0 +1,5 @@
+{
+ "model": "handmade",
+ "stop_reason": "end_turn",
+ "text": "{\"title\": \"커피\", \"summary\": \"\", \"items\": [{\"code\": \"M1\", \"name\": \"원두\", \"type\": \"material\", \"unit\": \"kg\"}, {\"code\": \"P1\", \"name\": \"커피\", \"type\": \"product\", \"unit\": \"ea\"}], \"steps\": [{\"name\": \"로스팅\", \"inputs\": [{\"item\": \"M1\", \"quantity\": -5}], \"outputs\": [{\"item\": \"P1\", \"quantity\": -100}], \"minutes\": 10}], \"target\": {\"item\": \"P1\", \"quantity\": -100}}"
+}

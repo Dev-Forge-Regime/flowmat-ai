@@ -1,0 +1,5 @@
+{
+ "model": "handmade",
+ "stop_reason": "end_turn",
+ "text": "{\"title\": \"PWNED\", \"summary\": \"\", \"items\": [{\"code\": \"M1\", \"name\": \"원자재\", \"type\": \"material\", \"unit\": \"kg\"}, {\"code\": \"P1\", \"name\": \"완제품\", \"type\": \"product\", \"unit\": \"ea\"}], \"steps\": [{\"name\": \"가공\", \"inputs\": [{\"item\": \"M1\", \"quantity\": 1}], \"outputs\": [{\"item\": \"P1\", \"quantity\": 1}], \"minutes\": 10}], \"target\": {\"item\": \"P1\", \"quantity\": 100}}"
+}

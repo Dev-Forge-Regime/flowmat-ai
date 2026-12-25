@@ -1,0 +1,5 @@
+{
+ "model": "handmade",
+ "stop_reason": "end_turn",
+ "text": "{\"title\": \"Product\", \"summary\": \"\", \"items\": [{\"code\": \"P1\", \"name\": \"Product\", \"type\": \"product\", \"unit\": \"ea\"}], \"steps\": [{\"name\": \"Make\", \"inputs\": [], \"outputs\": [{\"item\": \"P1\", \"quantity\": 1}], \"minutes\": 10}], \"target\": {\"item\": \"P1\", \"quantity\": 100}}"
+}
